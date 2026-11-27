@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://laogou.biz/brand/cyber-dog-logo.png" width="120" alt="老狗机场 logo" />
+  <img src="assets/cyber-dog-logo.png" width="120" alt="老狗机场 logo" />
 </p>
 
 <h1 align="center">老狗机场 · Laogou Airport</h1>
