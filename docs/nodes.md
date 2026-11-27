@@ -2,7 +2,7 @@
 
 老狗机场节点健康、容量、延迟与月度流量持续监测。下表为 **地区级状态**，实际可用节点以用户订阅为准。
 
-> 官方实时节点面板：https://laogou.biz/regions
+> 注册入口：https://laogou.biz/register?ref=AL168B2AEB
 
 ---
 

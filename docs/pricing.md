@@ -5,7 +5,7 @@
 - **共享线路**：按实际流量计费，充多少用多少，**永久会员，没有有效期**，不浪费。
 - **独享主机**：一人一机，给你单独的主机与带宽。
 
-> 官方价格页：https://laogou.biz/pricing
+> 注册入口：https://laogou.biz/register?ref=AL168B2AEB
 
 ---
 

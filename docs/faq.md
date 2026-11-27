@@ -68,7 +68,7 @@ A：老狗机场自 `2016.09.09` 稳定运行至今，服务可用率 99.98%，2
 
 ## 联系与支持
 
-- 官网：https://laogou.biz
+- 注册入口：https://laogou.biz/register?ref=AL168B2AEB
 - 在线客服：登录后进入控制台 → 在线客服
 - 服务条款：https://laogou.biz/legal/terms
 - 隐私政策：https://laogou.biz/legal/privacy

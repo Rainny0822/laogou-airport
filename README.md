@@ -10,8 +10,8 @@
 
 <p align="center">
   <a href="https://laogou.biz/register?ref=AL168B2AEB"><img src="https://img.shields.io/badge/立即上车-免费注册-ff4d4f?style=for-the-badge&logo=rocket" alt="立即注册"></a>
-  <a href="https://laogou.biz/#features"><img src="https://img.shields.io/badge/官网-laogou.biz-1890ff?style=for-the-badge" alt="官网"></a>
-  <a href="https://laogou.biz/pricing"><img src="https://img.shields.io/badge/套餐-明码标价-52c41a?style=for-the-badge" alt="套餐"></a>
+  <a href="docs/pricing.md"><img src="https://img.shields.io/badge/套餐-明码标价-52c41a?style=for-the-badge" alt="套餐"></a>
+  <a href="docs/guide.md"><img src="https://img.shields.io/badge/使用教程-客户端配置-1890ff?style=for-the-badge" alt="教程"></a>
 </p>
 
 <p align="center">
@@ -91,7 +91,7 @@ https://laogou.biz/register?ref=AL168B2AEB
 - ✓ 默认开启自动续费
 - ✓ AI 专用主机 / IDC 标准主机，海量库存随用随取
 
-> 完整价格表见 [docs/pricing.md](docs/pricing.md) · 官方价格页 [laogou.biz/pricing](https://laogou.biz/pricing)
+> 完整价格表见 [docs/pricing.md](docs/pricing.md)
 
 ---
 
@@ -120,17 +120,17 @@ https://laogou.biz/register?ref=AL168B2AEB
 
 ---
 
-## 🔗 官方入口
+## 🔗 注册入口
 
-| 入口 | 链接 |
-| :--- | :--- |
-| 官网 | https://laogou.biz |
-| 产品优势 | https://laogou.biz/#features |
-| 套餐价格 | https://laogou.biz/pricing |
-| 全球节点 | https://laogou.biz/regions |
-| 推广返现 | https://laogou.biz/promotion-cashback |
-| 注册入口（推广） | https://laogou.biz/register?ref=AL168B2AEB |
-| 永久备用域名 | LAOGOUYUN.COM · LAOGOU.DE |
+**唯一注册入口（带返现，请从这里进入）**：
+
+```
+https://laogou.biz/register?ref=AL168B2AEB
+```
+
+<a href="https://laogou.biz/register?ref=AL168B2AEB"><img src="https://img.shields.io/badge/🚀%20立即注册并免费使用-ff4d4f?style=for-the-badge" alt="立即注册"></a>
+
+> 💡 防失联备用域名：`LAOGOUYUN.COM` · `LAOGOU.DE`（注册请仍从上方链接进入，以保留返现）
 
 ---
 
